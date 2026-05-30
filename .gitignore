@@ -1,0 +1,21 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Learning data (user-specific)
+learning/
